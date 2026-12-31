@@ -4,7 +4,7 @@ export default function MealsScreen() {
     return (
         <View style={styles.container}>
             <Text style={styles.title}>Plan de Repas</Text>
-            <Text style={styles.subtitle}>Dev 3: Spoonacular API + meal_plans</Text>
+            <Text style={styles.subtitle}>Dev 3: Spoon is a bitch API + meal_plans</Text>
         </View>
     );
 }

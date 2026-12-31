@@ -4,7 +4,7 @@ export default function HistoryScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Historique & Favoris</Text>
-      <Text style={styles.subtitle}>Dev 2: SQLite scan_history FlatList</Text>
+      <Text style={styles.subtitle}>my snake is solid</Text>
     </View>
   );
 }

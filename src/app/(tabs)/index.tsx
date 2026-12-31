@@ -4,7 +4,7 @@ export default function ScannerScreen() {
     return (
         <View style={styles.container}>
             <Text style={styles.title}>Scanner de Code-Barres</Text>
-            <Text style={styles.subtitle}>Dev 1: CameraView + OpenFoodFacts API</Text>
+            <Text style={styles.subtitle}>This is a test</Text>
         </View>
     );
 }

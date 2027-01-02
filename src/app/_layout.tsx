@@ -23,6 +23,17 @@ export default function RootLayout() {
   return (
     <Stack screenOptions={{ headerShown: false }}>
       <Stack.Screen name="(tabs)" />
+      <Stack.Screen
+        name="product/[barcode]"
+        options={{
+          headerShown: true,
+          title: 'Fiche Produit',
+          headerBackTitle: 'Scanner',
+          headerTintColor: '#10B981',
+          headerStyle: { backgroundColor: '#FFFFFF' },
+          headerTitleStyle: { fontWeight: '700', color: '#111827' },
+        }}
+      />
     </Stack>
   );
 }
